@@ -1,0 +1,12 @@
+package com.example.product.Models.DTO.Res;
+
+import jakarta.validation.constraints.*;
+
+import java.math.BigDecimal;
+
+public record ProductRes(
+        Long id,
+        String name,
+        BigDecimal sellPrice
+) {
+}
